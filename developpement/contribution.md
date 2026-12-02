@@ -23,7 +23,7 @@ L'auteur reste responsable de comprendre et vérifier le code produit avec Claud
 
 La demande précise le problème, l'utilisateur et son rôle, le comportement attendu, les exclusions de périmètre et des exemples d'acceptation observables. L'investigation identifie les dépôts touchés, producteurs/consommateurs, contraintes de données et questions ouvertes. Une règle métier incertaine est soumise au PO avant d'être transformée en comportement.
 
-Un correctif local suit une investigation courte. Un nouveau service, une évolution de contrat, de schéma ou de droits exige une décision technique et un ordre d'intégration explicites. Utiliser les [repères de code](patterns/backend.md).
+Un correctif local suit une investigation courte. Un nouveau service, une évolution de contrat, de schéma ou de droits exige une décision technique et un ordre d'intégration explicites. Utiliser le [guide de nouveau service](new-service.md) et les [repères de code](patterns/backend.md).
 
 ## Relecture et définition de terminé
 
@@ -76,3 +76,8 @@ Cette commande est exécutée depuis la racine du dépôt source. Elle ne publie
 Sources vérifiées à `571938d` : `.gitmodules`, `package.json`, scripts de validation, workflows documentaire et partagé du dépôt source, workflows des services aux commits enregistrés.
 
 [Retour à l'index](../index.md)
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/developpement/contribution.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/developpement/contribution.md) (accès au dépôt privé requis).

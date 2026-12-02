@@ -33,3 +33,8 @@ Mettre à jour la documentation du comportement, de la configuration ou de la pr
 - Ajouter des `AGENTS.md` locaux quand un service demande des instructions spécifiques.
 - Finaliser les contrats, modèles de données et règles métier dans leurs chapitres communs.
 - Faire réaliser une petite contribution représentative, puis contrôler fichiers modifiés, vérifications et documentation.
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/agents/index.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/agents/index.md) (accès au dépôt privé requis).

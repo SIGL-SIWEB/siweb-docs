@@ -44,3 +44,8 @@ SiWeb développe les applications ; SiOps exploite l'infrastructure. Le site vit
 Les modifications se font dans le dépôt privé `SIGL-SIWEB/local-environment`, sous `docs/`. GitHub Pages est sa copie de lecture. L'inventaire de travail, la feuille de route interne et les procédures d'accès à la production restent dans le dépôt privé. [Comment maintenir et publier ces pages](transmission/maintenir-documentation.md).
 
 La référence propre à un service reste dans son dépôt ; les fiches centrales y renvoient. Les instructions des agents dirigent vers les mêmes guides, sans recopier les standards. Les bilans annuels enregistrent les révisions remises et les lacunes ; ils ne remplacent pas les guides courants.
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/index.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/index.md) (accès au dépôt privé requis).

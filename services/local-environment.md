@@ -51,3 +51,8 @@ La racine ne lance pas tous les tests applicatifs. Les scripts documentaires se 
 ## Sources et couverture restante
 
 Référence applicative examinée : [571938d](https://github.com/SIGL-SIWEB/local-environment/tree/571938d425472227e11d006f141de4b1120cf948). Confirmer les versions réellement déployées, les configurations et l’exercice de démarrage. Les révisions plus récentes de CI doivent être examinées avant une livraison applicative.
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/services/local-environment.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/services/local-environment.md) (accès au dépôt privé requis).

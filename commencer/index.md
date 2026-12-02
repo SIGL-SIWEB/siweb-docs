@@ -30,3 +30,8 @@ Pour une intervention sur le site public, suivre la [fiche site-vitrine](../serv
 - Valider les versions de runtime et les modèles de configuration.
 - Préparer des données et identités de test réellement synthétiques.
 - Faire suivre ce parcours par une personne qui ne connaît pas le projet.
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/commencer/index.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/commencer/index.md) (accès au dépôt privé requis).

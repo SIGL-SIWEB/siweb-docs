@@ -38,3 +38,8 @@ Conserver les statuts et formats d'erreur compatibles avec le contrat existant, 
 Pour une opération SQL + stockage/email, définir le résultat lorsque la deuxième étape échoue. La transaction SQL ne rend pas une suppression d'objet ou un email réversible. Documenter nettoyage, reprise, répétition et vérification ; ne pas journaliser les tokens ou contenus sensibles pour diagnostiquer.
 
 La preuve attendue est décrite dans les [repères de tests](testing.md). Les rôles et règles métier propres à un module restent dans sa [fiche et son dépôt](../../services/index.md).
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/developpement/patterns/api.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/developpement/patterns/api.md) (accès au dépôt privé requis).

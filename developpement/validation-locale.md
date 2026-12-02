@@ -74,3 +74,8 @@ Les checks documentaires du dépôt racine valident la copie, les liens et ses s
 Sources : compositions et SQL racines, `/healthz` de Scolarité, initialisations Scolarité/Notes/Yearbook aux commits enregistrés, source du site vitrine à `8028e4ff`.
 
 [Retour à l'index](../index.md)
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/developpement/validation-locale.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/developpement/validation-locale.md) (accès au dépôt privé requis).

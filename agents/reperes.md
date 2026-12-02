@@ -29,3 +29,8 @@ Pour une modification couvrant plusieurs dépôts : identifier le producteur et 
 Comparer la révision du chapitre, le pointeur racine et la branche du service. Stages illustre la différence : un README au pointeur racine, une implémentation sur le `main` propre au service. Ne pas considérer ces états comme identiques.
 
 Les plans sous `docs/superpowers/` sont historiques. L’inventaire et les procédures privées se consultent avec l’accès au dépôt source ; ils ne sont pas inclus dans le site public.
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/agents/reperes.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/agents/reperes.md) (accès au dépôt privé requis).

@@ -77,3 +77,8 @@ L'implémentation de Stages sur son propre `main` (`f36a160e` observé le 9 octo
 Sources vérifiées : scripts de `package.json`, `README.md`, compositions racines, `package.json` d'Annuaire, configuration de Cassiopée, script `dev` de Notes, routes du front et arbre Git de Stages aux commits enregistrés. Le port de l'implémentation Stages hors référence est relevé au commit `f36a160e` de son dépôt.
 
 [Retour à l'index](../index.md)
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/developpement/demarrage.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/developpement/demarrage.md) (accès au dépôt privé requis).

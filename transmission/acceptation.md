@@ -42,3 +42,8 @@ Un accès essentiel absent, un secret dépendant d'un compte sortant sans relais
 ## Pendant l'année
 
 Mettre à jour les guides avec les changements, puis répéter la partie de l'exercice affectée par une nouvelle dépendance ou procédure. Mettre à jour et vérifier les comptes de revue dans les CODEOWNERS de chaque dépôt avant de retirer les accès sortants. Le bilan annuel référence ces guides à leurs révisions remises ; il ne les copie pas. Voir [maintenir la documentation](maintenir-documentation.md).
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/transmission/acceptation.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/transmission/acceptation.md) (accès au dépôt privé requis).

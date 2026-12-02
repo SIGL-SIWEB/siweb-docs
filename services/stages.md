@@ -51,3 +51,8 @@ Le workflow du `main` propre à Stages observé le 9 octobre comporte un relais 
 ## Sources et couverture restante
 
 [Référence enregistrée](https://github.com/SIGL-SIWEB/stages_back/tree/5a56cfdd88bdf7b0a51ac7cf1e980ee8c28e7ae0) ; [implémentation observée](https://github.com/SIGL-SIWEB/stages_back/tree/f36a160eb376ad2687a3bbaa78955b20cbbc5746). Priorité : confirmer la référence, le port, le raccordement front et les versions déployées.
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/services/stages.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/services/stages.md) (accès au dépôt privé requis).

@@ -34,3 +34,8 @@ Suivre la [validation locale](../validation-locale.md) et la [configuration](../
 La [matrice par dépôt](../../agents/verification.md) conserve les commandes existantes. Vérifier leurs versions/prérequis au commit travaillé et employer un mode non interactif approprié. Ne pas recopier une nouvelle matrice de commandes ici.
 
 Dans la PR, fournir commit, commande exacte, prérequis, dépendances simulées/réelles, résultat et limites. Un contrôle non exécuté ou déjà en échec reste signalé ; ne pas désactiver une règle ou un test pour obtenir un indicateur vert.
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/developpement/patterns/testing.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/developpement/patterns/testing.md) (accès au dépôt privé requis).

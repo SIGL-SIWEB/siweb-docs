@@ -40,3 +40,8 @@ Pour chaque contrôle : noter le dépôt/commit, la commande exacte, les préreq
 ## Vérifier la documentation
 
 La [procédure de maintien](../transmission/maintenir-documentation.md) décrit la copie autorisée, les liens et la construction Pages. Exécuter ces checks quand les chapitres, menus ou assets changent.
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/agents/verification.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/agents/verification.md) (accès au dépôt privé requis).

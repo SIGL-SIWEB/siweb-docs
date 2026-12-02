@@ -35,3 +35,8 @@ La [carte des services](../architecture/services.md) explique le relais observé
 - [Architecture](../architecture/index.md) : dépendances et sujets partagés.
 - [Parcours métier](../metier/index.md) : comportement attendu et règles à faire valider.
 - [Transmission](../transmission/index.md) : état de la reprise documentaire et passation.
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/commencer/vue-ensemble.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/commencer/vue-ensemble.md) (accès au dépôt privé requis).

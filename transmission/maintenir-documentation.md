@@ -64,3 +64,8 @@ Pour revenir à une version documentaire précédente, préparer une PR qui rét
 Inventaire détaillé, feuille de route interne, proposition d’architecture, anciens plans et procédures d’accès production ne font pas partie de l’allowlist publique. Ne pas copier de credentials ou de valeurs réelles de `.env` dans les chapitres ; indiquer leur emplacement géré.
 
 Le registre des responsabilités, les inventaires d'accès et les bilans annuels nominatifs restent également privés par défaut. Une nouvelle rubrique publique de transmission demande une revue fichier par fichier ; ne pas publier un dossier entier par motif de chemin.
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/transmission/maintenir-documentation.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/transmission/maintenir-documentation.md) (accès au dépôt privé requis).

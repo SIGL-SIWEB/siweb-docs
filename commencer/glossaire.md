@@ -30,3 +30,8 @@ Ces définitions servent à lire la documentation. Les termes métier doivent ê
 | Vérifié | Contenu ayant fait l'objet de la vérification indiquée, pour une référence et un contexte précis. |
 
 Compléter ce glossaire au fil des [parcours métier](../metier/index.md), plutôt que d'inventer une définition à partir d'un nom de fichier.
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/commencer/glossaire.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/commencer/glossaire.md) (accès au dépôt privé requis).

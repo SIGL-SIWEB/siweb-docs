@@ -96,3 +96,8 @@ SiWeb maintient le code et les contenus. Faire confirmer avec SiOps les responsa
 Sources : [README à la révision examinée](https://github.com/SIGL-SIWEB/site-vitrine/blob/8028e4ff7026d81bd5f3c75a1ce181cbd7ecdad9/README.md), `package.json`, `.angular-cli.json`, Dockerfile, source Angular et configurations de tests au même commit. L'hébergement est décrit d'après ces sources, sans opération de publication ni vérification du compte fournisseur.
 
 [Retour à l'index](../index.md)
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/services/site-vitrine.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/services/site-vitrine.md) (accès au dépôt privé requis).

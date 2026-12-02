@@ -19,7 +19,7 @@ Les workflows de services examinés dans les [fiches applicatives](../services/i
 
 Leurs jobs de publication dépendent du job de vérification applicative ; l'audit est un autre job. Cela ne prouve donc pas que l'audit bloque la publication. Les tests peuvent aussi être désactivés par les paramètres. Examiner les jobs et leurs dépendances au commit réellement appelé, sans assimiler le libellé du workflow à une garantie.
 
-La proposition backend de cette livraison ajoute un mode `strict-checks` qui exige les tests et conditionne l'image à la réussite de l'audit, ainsi qu'une sortie digest et un label de révision. Le comportement historique reste compatible pour les consommateurs qui ne l'activent pas ; le frontend n'est pas migré. Le PR pilote Stages raccorde sa livraison à ses propres tests/audit dans le même lancement ; sa vérification GitHub et ses vulnérabilités préexistantes restent à traiter avant acceptation.
+La proposition backend de cette livraison ajoute un mode `strict-checks` qui exige les tests et conditionne l'image à la réussite de l'audit, ainsi qu'une sortie digest et un label de révision. Voir la [stack et la maintenance des workflows](stack.md). Le comportement historique reste compatible pour les consommateurs qui ne l'activent pas ; le frontend n'est pas migré. Le PR pilote Stages raccorde sa livraison à ses propres tests/audit dans le même lancement ; sa vérification GitHub et ses vulnérabilités préexistantes restent à traiter avant acceptation.
 
 Depuis `8b420e3`, le workflow backend propose aussi un mode opt-in `single-image` : l'image n'est construite que sur `dev`, puis le job `promote` recopie le même digest sous le tag `<env>-<sha>` lors du merge vers `preprod`/`main`, sans reconstruction. Combiné à `strict-checks`, seule la construction sur `dev` attend l'audit ; la promotion réutilise cette image déjà contrôlée et ne relance pas l'audit. Aucun exercice de promotion ni configuration ImageUpdater côté SiOps n'a été vérifié dans cette livraison.
 
@@ -54,3 +54,8 @@ Changer l'image n'annule pas une migration SQL ni une suppression de fichier. Un
 ## Après validation
 
 Le runbook du service conserve les commandes vérifiées et références de plateforme. Le présent guide conserve uniquement les exigences transversales. La [transmission](../transmission/index.md) reprend les preuves et les lacunes ; aucune copie de runbook n'est maintenue dans un bilan annuel.
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/developpement/deployment.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/developpement/deployment.md) (accès au dépôt privé requis).

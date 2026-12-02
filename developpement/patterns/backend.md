@@ -35,3 +35,8 @@ Suivre la structure du service existant. N'ajouter une couche ou un dépôt abst
 Dans [Notes à 72754d94](https://github.com/SIGL-SIWEB/note_back/blob/72754d94bed4727e802a2fc74cf302c18d6b8375/tsoa.json) (accès requis), TSOA utilise les contrôleurs sources, génère le contrat et les routes sous `build/`, et référence `src/authentication.ts`. Modifier les sources et employer la commande de génération déclarée ; ne pas corriger durablement une route générée.
 
 Pour le comportement attendu et sa preuve, suivre les repères [API](api.md) et [tests](testing.md). La [matrice de vérification](../../agents/verification.md) reste la source des commandes par dépôt.
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/developpement/patterns/backend.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/developpement/patterns/backend.md) (accès au dépôt privé requis).

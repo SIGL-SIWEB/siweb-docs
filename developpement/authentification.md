@@ -68,3 +68,8 @@ Les codes d'erreur varient : certains helpers utilisent `401` pour un mauvais gr
 Sources : `intra/src/index.tsx`, `useUserGroup.ts`, enum `Group`, helpers d'authentification des services et guard d'Annuaire aux commits enregistrés. Pour les variables, consulter [Configuration](configuration.md) ; pour la preuve de fonctionnement, consulter [Validation locale](validation-locale.md).
 
 [Retour à l'index](../index.md)
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/developpement/authentification.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/developpement/authentification.md) (accès au dépôt privé requis).

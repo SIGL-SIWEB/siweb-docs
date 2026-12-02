@@ -38,3 +38,8 @@ L’[environnement commun](local-environment.md) coordonne les sous-modules et l
 Chaque fiche doit couvrir : rôle/responsabilités, carte du code, exécution/configuration, données, contrats/droits, parcours métier, tâches/effets externes, vérifications, livraison/récupération et sources/limites.
 
 Le statut de références historiques telles que `yearbook-back` et les réservations reste à confirmer dans l’inventaire privé. Elles ne sont pas présentées ici comme applications actives.
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/services/index.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/services/index.md) (accès au dépôt privé requis).

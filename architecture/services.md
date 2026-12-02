@@ -58,3 +58,8 @@ Son absence de la composition et des pointeurs racines ne le retire pas du produ
 Sources vérifiées : `.gitmodules`, arbre Git, `docker-compose.yml`, `docker-compose.all.yml`, `package.json`, configuration des services, workflows du dépôt racine et des services aux commits enregistrés, CI des branches `main` de services observées le 9 octobre 2026. Les versions de production restent à confirmer avec SiOps.
 
 [Retour à l'index](../index.md)
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/architecture/services.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/architecture/services.md) (accès au dépôt privé requis).

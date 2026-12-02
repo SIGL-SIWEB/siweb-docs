@@ -55,3 +55,8 @@ Lire le workflow du service à la révision concernée : les workflows examinés
 [Arbre à la révision examinée](https://github.com/SIGL-SIWEB/yearbook_back/tree/3d617e8fe3b57bc20899028677a56f8303ed9bde) ; `package.json`, points d’entrée et configuration. Cette fiche est un repère de code, pas une référence complète des règles métier.
 
 À compléter : contrats par endpoint, matrice des droits, modèle de données, exemples métier, vérifications exécutées, versions déployées et procédures de reprise.
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/services/yearbook.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/services/yearbook.md) (accès au dépôt privé requis).

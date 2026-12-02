@@ -34,3 +34,8 @@ Comprendre les frontières du système, ses dépendances et ses données.
 La carte existante décrit le développement local et le relais CI observé. Elle ne constitue pas un inventaire de production. Les versions déployées et les détails de plateforme doivent être confirmés avec SiOps.
 
 [Suivre la couverture et l’ordre de travail](../transmission/couverture.md).
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/architecture/index.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/architecture/index.md) (accès au dépôt privé requis).

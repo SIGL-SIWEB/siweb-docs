@@ -44,3 +44,8 @@ La structure est en place ; la récupération des connaissances reste en cours. 
 - **Vérifié** : vérification décrite, avec date, référence, contexte et résultat. Ce statut n’implique pas automatiquement une validation de production.
 
 Les fiches applicatives restent **Brouillon** jusqu’aux exercices et relectures appropriés. Le prochain jalon est l’onboarding reproductible et les fondations partagées.
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/transmission/couverture.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/transmission/couverture.md) (accès au dépôt privé requis).

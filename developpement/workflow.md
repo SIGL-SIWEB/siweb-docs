@@ -155,3 +155,8 @@ Validé PO n'a pas d'automatisation : seul le PO met ce statut. La règle « fus
 L'agent ne ferme pas un ticket, ne change pas sa priorité et ne modifie pas son périmètre sans accord humain. Il ne met jamais un ticket en Validé PO, n'ouvre pas de promotion vers `main` sans décision du PO, et ne modifie ni projets, ni statuts, ni labels, ni templates Linear sans demande du PO. Il ne recopie jamais de secret ni de valeur de `.env` dans Linear.
 
 [Retour au guide de développement](index.md)
+
+
+---
+
+Source de cette publication : [révision `fff014c96a9d8b8400e87fe31c012e0035cd1697`](https://github.com/SIGL-SIWEB/local-environment/blob/fff014c96a9d8b8400e87fe31c012e0035cd1697/docs/developpement/workflow.md). [Modifier la source](https://github.com/SIGL-SIWEB/local-environment/edit/main/docs/developpement/workflow.md) (accès au dépôt privé requis).

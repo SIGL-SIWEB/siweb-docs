@@ -153,6 +153,16 @@
         "url": "/developpement/workflow.html"
       },
       {
+        "title": "Stack et starter proposés",
+        "path": "developpement/stack.md",
+        "url": "/developpement/stack.html"
+      },
+      {
+        "title": "Créer un service",
+        "path": "developpement/new-service.md",
+        "url": "/developpement/new-service.html"
+      },
+      {
         "title": "Repères et responsabilités backend",
         "path": "developpement/patterns/backend.md",
         "url": "/developpement/patterns/backend.html"
