@@ -22,8 +22,8 @@ La structure est en place ; la récupération des connaissances reste en cours. 
 | Architecture | Carte des services, ports et relais SiWeb/SiOps. | Versions déployées, données, flux, contrats et droits. |
 | Services | Catalogue des dix applications et premières fiches ; environnement commun. | Compléter les contrats, modèles, règles et contrôles de chaque service. |
 | Parcours métier | Liste des parcours et format attendu. | Faire valider les règles et exemples par un responsable métier. |
-| Développer | Contribution et matrice des commandes. | Exécuter les checks pertinents ; documenter fixtures, contrats et migrations. |
-| Livrer et exploiter | Dépannage et périmètre des procédures. | Confirmer les CI effectives ; exercer livraison, rollback et récupération. |
+| Développer | Contribution, critères de relecture, création de service, repères backend/API/tests et matrice des commandes. | Décider la stack et le starter ; exercer les checks et parcours avec fixtures synthétiques. |
+| Livrer et exploiter | Dépannage et guide de préparation/preuves de livraison. | Confirmer les CI effectives ; exercer livraison, rollback et récupération. |
 | Agents | Ordre de lecture, repères et vérification. | Faire une contribution représentative avec ces seuls repères. |
 | Transmission | Couverture et procédure documentaire. | Rédiger calendrier/passation et réaliser un exercice de reprise. |
 

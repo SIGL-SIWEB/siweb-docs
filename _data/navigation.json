@@ -151,6 +151,21 @@
         "title": "Flow de travail",
         "path": "developpement/workflow.md",
         "url": "/developpement/workflow.html"
+      },
+      {
+        "title": "Repères et responsabilités backend",
+        "path": "developpement/patterns/backend.md",
+        "url": "/developpement/patterns/backend.html"
+      },
+      {
+        "title": "Contrats, validation et permissions API",
+        "path": "developpement/patterns/api.md",
+        "url": "/developpement/patterns/api.html"
+      },
+      {
+        "title": "Tests, isolation et preuves",
+        "path": "developpement/patterns/testing.md",
+        "url": "/developpement/patterns/testing.html"
       }
     ]
   },
@@ -162,6 +177,11 @@
         "title": "Livrer et exploiter",
         "path": "exploitation/index.md",
         "url": "/exploitation/"
+      },
+      {
+        "title": "Préparer et vérifier une livraison",
+        "path": "developpement/deployment.md",
+        "url": "/developpement/deployment.html"
       },
       {
         "title": "Dépannage",
@@ -209,6 +229,11 @@
         "title": "Maintenir et publier la documentation",
         "path": "transmission/maintenir-documentation.md",
         "url": "/transmission/maintenir-documentation.html"
+      },
+      {
+        "title": "Exercer la reprise du projet",
+        "path": "transmission/acceptation.md",
+        "url": "/transmission/acceptation.html"
       }
     ]
   }

@@ -5,7 +5,7 @@ section: "developpement"
 status: "Brouillon"
 owner: "PO + tech lead SiWeb"
 reviewed: "2026-11-04"
-reference: "Flow décidé le 2026-11-02, amendé le 2026-11-04 (statut Validé PO, test en préprod, projets) ; espace Linear SIWeb-SIGL, équipe SIWEB"
+reference: "Flow décidé le 2026-11-02, amendé le 2026-11-04 (statut Validé PO, test en préprod, projets) et le 2026-11-20 (local-environment sur main, pointeurs de sous-modules en production) ; espace Linear SIWeb-SIGL, équipe SIWEB"
 verification: "Statuts, labels, template et cycles vérifiés dans Linear ; automatisations GitHub actives selon le PO (2026-11-04), mais le déplacement des seuls tickets cités vers Prod n'est pas encore exercé ; premier cycle non encore exercé"
 description: "Le parcours d'un ticket, de l'idée à la production, avec Linear et un agent."
 ---
@@ -102,6 +102,22 @@ La mise en production se fait sur décision du PO, éventuellement un autre jour
 - Sa ligne `Tickets :` liste **uniquement** les tickets en Validé PO dont le code figure dans le diff de ce dépôt.
 - Pour repérer le code non validé, l'agent prend les tickets dont les commits figurent dans le diff `preprod` → `main` et les compare aux tickets en Validé PO. Si le diff contient du code d'un ticket qui n'est pas en Validé PO (encore en Review PO, refusé et revenu en In Progress, oublié en Dev env) ou du code sans ticket, il le signale au PO avant d'ouvrir ou de compléter la PR. Le PO choisit d'attendre, de valider ce ticket ou d'exclure ce code.
 - Le tech lead fusionne la PR ; les tickets cités passent en Prod.
+
+## Cas du dépôt racine `local-environment`
+
+Décision du PO du 2026-11-20 : `local-environment` (documentation, workflows partagés, compositions, scripts, pointeurs de sous-modules) n'a pas de branches `dev` ni `preprod`. **Toutes ses PR ciblent directement `main`.** Les services gardent le parcours `dev` → `preprod` → `main` décrit plus haut.
+
+- Les étapes 1 à 5 s'appliquent, mais la PR vise `main`. Elle porte `SIWEB-NNN`, l'agent poste le Bilan, et le tech lead relit puis fusionne.
+- Les étapes 6 à 8 ne s'appliquent pas : ce dépôt n'est pas déployé en préprod, donc il n'y a ni Review PO ni Validé PO. Si le changement touche une procédure ou l'espace PO, le PO relit la PR avant sa fusion.
+- Côté Linear, ouvrir la PR vers `main` ne change pas le statut : le développeur ou son agent passe le ticket en In Review à la main. La fusion fait passer en Prod **tous** les tickets cités : ne citer que les tickets que la PR livre entièrement.
+
+### Pointeurs de sous-modules sur `main`
+
+Décision du tech lead du 2026-11-20 : **sur `main`, un pointeur de sous-module désigne la révision du service en production.** On le met à jour comme étape de livraison, dans une PR de `local-environment` qui cite le ticket livré.
+
+- Pourquoi pas la pointe de `dev` : elle bouge à chaque fusion dans n'importe quel service, personne ne la maintient, et les pointeurs ont déjà dérivé ainsi.
+- La règle est vérifiable (la révision est celle déployée) et rend `main` reproductible : après `git submodule update --init`, la pile obtenue fonctionne ensemble.
+- Pour travailler sur la branche `dev` d'un service, la sortir soi-même dans le sous-module.
 
 ## Automatisations GitHub
 

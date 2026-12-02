@@ -28,6 +28,8 @@ La composition complète lance aussi MySQL (`db`, port 3306) et Redis (`cache`, 
 
 ## Périmètre SiWeb / SiOps
 
+Pour la contribution, le PO valide le résultat métier, le tech lead porte les standards et les décisions techniques sensibles, et les développeurs implémentent, vérifient et relisent les changements. Voir le [cycle de contribution](../developpement/contribution.md). L'affectation individuelle et les accès sont conservés dans le dépôt privé ; aucun propriétaire opérationnel n'est déduit de cette carte.
+
 SiWeb développe le front, les API, les contrats et les règles métier. Sa documentation couvre les dépendances attendues, les variables nécessaires, les vérifications, la construction des images et leur livraison. SiOps exploite l'infrastructure qui héberge ces applications. Les procédures de plateforme, les accès et la confirmation des images réellement déployées doivent être validés avec SiOps.
 
 Les workflows de services aux commits enregistrés construisent des images dans GHCR et comportent un job qui met à jour des références d'images dans le dépôt d'infrastructure SiOps. La lecture complémentaire des branches `main` des neuf services le 9 octobre 2026 confirme la présence de ce relais, y compris pour Stages dans son propre dépôt. Le workflow partagé `local-environment/.github/workflows/reusable-backend.yml` construit et publie des images, sans job de déploiement. Ces deux mécanismes existent dans les sources examinées : vérifier le workflow utilisé par le service et l'environnement avant de décrire la livraison réelle. Le workflow de promotion du dépôt racine ouvre des pull requests ; il ne les fusionne pas et ne déploie pas.

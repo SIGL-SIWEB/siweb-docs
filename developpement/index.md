@@ -19,13 +19,15 @@ Faire un changement dans le bon dépôt et fournir les vérifications utiles.
 - [Contribuer au projet](contribution.md)
 - [Flow de travail](workflow.md)
 - [Vérification par dépôt](../agents/verification.md)
+- [Repères et responsabilités backend](patterns/backend.md)
+- [Contrats, validation et permissions API](patterns/api.md)
+- [Tests, isolation et preuves](patterns/testing.md)
 
 ## Chapitres à rédiger
 
 | Chapitre | Couverture attendue | État |
 | --- | --- | --- |
-| Structure du code | Points d’entrée, conventions par framework et fichiers générés. | À rédiger |
-| Tests et fixtures | Unitaires, intégration, end-to-end, doubles et données synthétiques. | À rédiger |
+| Tests et fixtures | Compléter les repères par des données synthétiques et des parcours exécutés. | À valider par service |
 | Contrats API | Index versionné des contrats, consommateurs, erreurs et compatibilité. | À rédiger |
 | Migrations | Évolution des schémas et configurations ; ordre de livraison entre dépôts. | À rédiger |
 
